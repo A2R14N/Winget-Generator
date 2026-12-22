@@ -110,6 +110,7 @@ const AppIcons = {
     'CPUID.CPU-Z': 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/CPU-Z_Icon.svg/2048px-CPU-Z_Icon.svg.png',
     'REALiX.HWiNFO': 'https://www.hwinfo.com/wp-content/themes/hwinfo/img/logo-sm.png',
     'Microsoft.Sysinternals.Suite': 'https://learn.microsoft.com/en-us/sysinternals/media/index/sysinternals.png',
+    'Klakk.Klakk': 'https://tryklakk.com/assets/images/logo.png',
 
     // ==========================================
     // Remote Access
