@@ -135,7 +135,8 @@ const AppData = {
             { name: "WinDirStat", id: "WinDirStat.WinDirStat" },
             { name: "Revo Uninstaller", id: "RevoUninstaller.RevoUninstaller" },
             { name: "Bulk Crap Uninstaller", id: "Klocman.BulkCrapUninstaller" },
-            { name: "Sysinternals Suite", id: "Microsoft.Sysinternals.Suite" }
+            { name: "Sysinternals Suite", id: "Microsoft.Sysinternals.Suite" },
+            { name: "Klakk (trial)", id: "Klakk.Klakk" }
         ]
     },
 
